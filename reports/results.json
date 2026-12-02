@@ -95,5 +95,12 @@
   { "week": "Week 8", "type": "prop", "pick": "J.K. Dobbins (DEN) — Over 30.5 rushing yards", "result": "loss", "actual": "13 rushing yards" },
   { "week": "Week 8", "type": "prop", "pick": "Jacory Croskey-Merritt (WAS) — Over 32 rushing yards", "result": "void", "actual": "did not play", "note": "inactive again with the same groin issue that voided his Week 6 pick — a repeat injury-check miss on the same player" },
   { "week": "Week 8", "type": "prop", "pick": "D'Andre Swift (CHI) — Over 43.5 rushing yards", "result": "win", "actual": "69 rushing yards" },
-  { "week": "Week 8", "type": "prop", "pick": "Jaxon Smith-Njigba (SEA) — Over 96 receiving yards", "result": "win", "actual": "118 receiving yards" }
+  { "week": "Week 8", "type": "prop", "pick": "Jaxon Smith-Njigba (SEA) — Over 96 receiving yards", "result": "win", "actual": "118 receiving yards" },
+  { "week": "Week 10", "type": "spread", "pick": "New York Jets +8.5", "result": "loss", "actual": "Buffalo 31, NY Jets 12 (Jets did not cover)" },
+  { "week": "Week 10", "type": "spread", "pick": "Tennessee Titans +10.5", "result": "loss", "actual": "Jacksonville 40, Tennessee 23 (Titans did not cover)" },
+  { "week": "Week 10", "type": "prop", "pick": "James Cook (BUF) — Over 71 rushing yards", "result": "win", "actual": "157 rushing yards" },
+  { "week": "Week 10", "type": "prop", "pick": "Josh Allen (BUF) — Over 189.5 passing yards", "result": "win", "actual": "196 passing yards" },
+  { "week": "Week 10", "type": "prop", "pick": "CeeDee Lamb (DAL) — Over 52.5 receiving yards", "result": "win", "actual": "72 receiving yards" },
+  { "week": "Week 10", "type": "prop", "pick": "Amon-Ra St. Brown (DET) — Over 56 receiving yards", "result": "win", "actual": "98 receiving yards" },
+  { "week": "Week 10", "type": "prop", "pick": "Kyren Williams (LA) — Over 37.5 rushing yards", "result": "loss", "actual": "23 rushing yards" }
 ]
